@@ -1,0 +1,18 @@
+{
+  "short_name": "GE103 Attendance",
+  "name": "GE103 Attendance Tracking System",
+  "description": "ระบบเช็คชื่อและประเมินผลการเข้าชั้นเรียนวิชา GE103 ออฟไลน์ บันทึกข้อมูลปลอดภัยรวดเร็วในเครื่องผู้สอน",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3200/3200787.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#f8fafc",
+  "theme_color": "#2563eb",
+  "display": "standalone",
+  "orientation": "portrait"
+}

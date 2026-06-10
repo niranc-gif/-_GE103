@@ -1,0 +1,6 @@
+{
+  "name": "GE103 Attendance System",
+  "description": "ระบบเช็คชื่อเข้าเรียนสำหรับวิชา GE103 จัดการรายชื่อ บันทึกสถิติรายคาบ และรายงานผลในเบราว์เซอร์ออฟไลน์ (GE103 Offline Attendance System)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
